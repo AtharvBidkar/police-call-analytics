@@ -1,0 +1,11 @@
+{
+  "category": "Assault",
+  "location": "1330 El Paseo de Saratoga",
+  "suspect_description": "White male, about 40 years old, medium height and build, dark hair under a baseball cap, wearing a sweatshirt.",
+  "weapon_used": "Gun",
+  "victim_injured": true,
+  "time_of_incident": "During the call",
+  "urgency": "High",
+  "summary": "A caller reports a disturbance at a store that escalated when a man pulled out a gun and shot someone. The caller and others locked themselves in a back room while police were dispatched.",
+  "recommended_action": "Ensure officers secure the scene, provide medical assistance to the victim, and search for the suspect matching the description."
+}
